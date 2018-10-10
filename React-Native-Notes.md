@@ -1,5 +1,3 @@
-h1>React Native Notes</h1>
-
 <h2>Setting up Development Environment</h2>
 <p>Install <a href="https://nodejs.org/en/download/">NodeJS</a>, <a href="https://www.npmjs.com/get-npm">NPM</a>, <a href="https://expo.io/tools#cli">Expo-CLI</a>, <a href="https://developer.android.com/studio/">Android Studio</a> (Solely for the Android Emulator), <a href="https://software.intel.com/en-us/articles/intel-hardware-accelerated-execution-manager-intel-haxm">HAXM</a></p>
 
