@@ -28,7 +28,7 @@ Expo - <a href="https://expo.io/tools">https://expo.io/tools</a>
 <li>Limits your ability to use native libraries (there are work arounds) but this should not be an issue</li>
 </ul>
 
-<h3>React Navigation - https://reactnavigation.org/</h3>
+<h3><a href="https://reactnavigation.org">React Navigation</a></h3>
 <p>A javascript library to handle navigation (i.e. between the different screens of the application as well as Authentication flow) this seems like the best of the available options for our use case</p>
 <p><a href="https://medium.com/handlebar-labs/navigating-navigation-in-react-native-26c7e4690f94">An article on other options</a></p>
 
