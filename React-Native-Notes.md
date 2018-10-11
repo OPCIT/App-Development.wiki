@@ -54,7 +54,7 @@ See: https://github.com/wcandillon/react-native-responsive-ui</p>
 <p>React Native Responsive Screen - For scaling to different dimensions (i.e. If you want the same layout scaled on different devices)</br>See: <a href="https://www.npmjs.com/package/react-native-responsive-screen">https://www.npmjs.com/package/react-native-responsive-screen</a></p>
 
 
-<strong><em>React Native heavily uses CSS flexbox</em></strong>
+<p><strong><em>React Native heavily uses CSS flexbox</em></strong> If you can't see something on screen that should be there it's probably a CSS issue.</p>
 
 <h3>CSS</h3>
 <ul>
