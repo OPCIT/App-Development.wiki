@@ -33,7 +33,7 @@ Expo - <a href="https://expo.io/tools">https://expo.io/tools</a>
 <p><a href="https://medium.com/handlebar-labs/navigating-navigation-in-react-native-26c7e4690f94">An article on other options</a></p>
 
 <h2>Authentication</h2>
-<p>If we require user authentication i.e. to display users priveleges card, React Native can communicate with Drupal via a REST API using JSON Web Token.
+<p>If we require user authentication i.eReact Native can communicate with Drupal via a REST API using JSON Web Token.
 Modules are avaliable to cover the basics of this in Drupal 8:</p>
 <ul>
 <li><a href="https://www.drupal.org/project/restui">https://www.drupal.org/project/restui</a></li>
@@ -42,10 +42,9 @@ Modules are avaliable to cover the basics of this in Drupal 8:</p>
 
 <p>See: <a href="https://dropsolid.com/en/blog/drupal-8-and-react-native">Drupal 8 and React Native</a></p>
 
-<p>Drupal 7 support however is spotty:<br/>
-<a href="https://www.drupal.org/project/jwt/issues/2990298">https://www.drupal.org/project/jwt/issues/2990298</a></p>
+<p>Drupal 7 support is possible via <a href="https://www.drupal.org/project/services">Services</a> and <a href="https://www.drupal.org/project/oauth2_authentication">OAuth2</a><br/>
 
-<p>We may need to do some custom module development on the Drupal side to handle things:<br/><a href="https://drupalize.me/series/building-web-services-drupal-7">Building web services in Drupal 7</a></p>
+
 
 <h2>Layout / Design</h2>
 <p>React Native Responsive UI - A library for dealing with different screen dimensions (i.e. If you want different layouts for different devices)<br/>
