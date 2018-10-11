@@ -42,7 +42,7 @@ Modules are avaliable to cover the basics of this in Drupal 8:</p>
 
 <p>See: <a href="https://dropsolid.com/en/blog/drupal-8-and-react-native">Drupal 8 and React Native</a></p>
 
-<p>Drupal 7 support is possible via <a href="https://www.drupal.org/project/services">Services</a> and <a href="https://www.drupal.org/project/oauth2_authentication">OAuth2</a><br/>
+<p>Drupal 7 support is possible via <a href="https://www.drupal.org/project/services">Services</a> and <a href="https://www.drupal.org/project/oauth2_authentication">OAuth2</a>.<br/>
 
 
 
