@@ -1,7 +1,7 @@
 <h2>Setting up Development Environment</h2>
 <p>Install <a href="https://nodejs.org/en/download/">NodeJS</a>, <a href="https://www.npmjs.com/get-npm">NPM</a>, <a href="https://expo.io/tools#cli">Expo-CLI</a>, <a href="https://developer.android.com/studio/">Android Studio</a> (Solely for the Android Emulator), <a href="https://software.intel.com/en-us/articles/intel-hardware-accelerated-execution-manager-intel-haxm">HAXM</a></p>
 
-<p>Note: Expo-CLI is fussy about the version of NodeJS and NPM. I had to install <a href="https://github.com/mklement0/n-install">N Install</a> to manage the versions, as I was finding the NodeJS Windows installer was installing a lower version (4.26) that it was meant to and is required by NodeJS.</p>
+<p>Note: Expo-CLI is fussy about the version of NodeJS and NPM. I had to install <a href="https://github.com/mklement0/n-install">N Install</a> to manage the versions, as I was finding the NodeJS Windows installer was installing a lower version (4.26) that it was meant to and is required by NodeJS. Expo-CLI should be installed via Windows Power Shell not Ubuntu</p>
 
 Android / iOS devices with Expo client app installed:
 <ul>
